@@ -1,0 +1,465 @@
+﻿Remmorchant Notes. By Yaur/Naur (Angmar)
+
+
+Boss 1 - Bratha Tasakh, Lady of Many Venoms
+
+
+Two Phases, each with 52M morale on T5
+
+
+Lightning Phase
+
+
+Role Specific
+
+
+Tank Strategy : Kite or Face Tank. Swap to other tank if static charge hurts a lot
+Yellow Support : Keep debuffs on boss active. Prio enrage
+DPS Support : Oathies on cooldown
+Heals : Focus player with arcing lightning
+DPS : Pewpew
+
+
+Fight Mechanics
+
+
+  
+
+	Only on tanks. Higher tiers may need to tank swap
+	  
+
+	Distributed hit. Appears on the buff bar (and you are disabled?). Call it out
+	  
+
+	  
+
+Separate from the group. 10m Radius
+	
+
+
+
+
+
+Acid Phase
+
+
+Fight Path
+  
+
+  
+
+
+
+Role Specific
+
+
+Tank Strategy : Kite. Swap to second tank if clinging acid hurts too much
+Yellow Support : Keep Debuffs on boss active. Prio disable. Slow Ungol Brood-mother (the spider players with fixated kite)
+DPS Support : Oathies on Cooldown
+Heals : Heal
+DPS : Melee DPS need to be aware of dripping Ichor pools.
+
+
+Fight Mechanics
+
+
+  
+
+	Tiers up only on tanks. Higher tiers may need to tank swap at t10. Only removed OoC. Avoided mainly via kiting
+	  
+  
+
+
+
+	Tanks MAY drop this. Will do instant % morale damage when entering a pool and a smaller tiering morale dot when remaining in one. Avoid running into this.
+	  
+
+	Reference the map. The spider will instantly kill you if it reaches you and will also drop pools of acid. Do not drop acid pools in the group. Unknown if we need to kill the spider or have tank pull into group
+	
+
+Fire Phase
+
+
+Figure it out smart guy
+
+
+Sidebosses - GRAGARAG (b1) , GURUTHANG (b2), and GAMNAGOL (b3).  
+
+
+Gragarag
+
+
+DPS boss. DPS webs. Dont cleanse Poison, Dont Stay in puddles if it hurts too much
+
+
+  
+
+	  
+
+	Do not pot this poison or it will drop a slowing puddle
+	  
+
+	  
+
+	damaging Puddles will spawn under people who do not cure the poison. These (apparently) dont do that much damage
+	  
+
+	  
+
+	Every 45 seconds (½ morale?) The boss will drop a giant web on the ground that must be dpsd
+	  
+
+	  
+
+	If you do not kill the aforementioned web you will receive major falling injuries or just wipe on t3+
+	
+
+
+
+Guruthang
+
+
+
+
+  
+
+	  
+
+	This is caused by a random melee skill the boss can use. Kite the boss to avoid it. This can tier up to 100% evade and -100% tactical
+	  
+
+	  
+
+	Threat drop
+	  
+
+	  
+
+	Targets a random player. Stuns anyone around them
+	
+
+GAMNAGOL
+
+
+Figure it out
+
+
+Boss 2 - Thossulun the Massive
+
+
+Overview
+
+
+Phase 1: Thossulun summons a miniboss, miniboss spawns adds and is burned to 10% morale. After which the miniboss is brought to Thossulun and killed. Thossulun is brought down to (ideally) 50% morale.
+Phase 2: If Thossulun is not brought down to 50% morale, repeat phase 1
+Phase 3: Thossulun can move, but is tanked where she starts. Burn down boss and deal with adds as they appear. Do not enter blue puddles. Keep aware of spitters. Backs to wall because of knockback
+
+
+Role Specific
+Tank Strategy : Single Tank or Second tank to pick up adds. Keep minibosses and adds away from Thos until miniboss is low. See mechanics
+Yellow Support : CJ Blight spitter, keep disables on adds and boss. Enrage boss when dps phase starts
+DPS Support : Oathies during DPS phase on main boss
+Heals : Cycle cooldowns with tank. Communicate when fates or bubble is down. Focus heals on those with stacked acid bleeds
+DPS : Burn minibosses down then focus adds when spawned.  Add priority Parasitic Larvae -> -> Beetle -> Winged Grydberg -> Spitters
+
+
+
+
+Fight Mechanics
+  
+
+	  
+
+	Keep adds and minibosses away from Thossulun until DPS phase.
+	  
+
+	  
+
+	Thossulun will have this buff. This is temporarily removed by killing one of her daughters (miniboss) next to her. 
+	  
+
+	  
+  
+
+	When in melee range (during DPS phase) Thossulun or the miniboss may drop the tank’s threat and must be taunted
+	  
+
+	  
+  
+
+	Both bosses and minibosses have a frontal AoE cleave skill. Be sure you are not in front of the boss
+	  
+
+	  
+
+	Miniboss will target a random player. At the end of the effect, a parasitic larva will spawn T3+
+	  
+
+	  
+
+	Spawned after parasites ends. Can apply spread infection to spawn more parasitic larva T3+
+	  
+
+	  
+
+	High damage adds that applies a stacking bleed, ignores taunts
+	  
+
+	  
+
+	Slowly builds stacks of volatility then explodes, dealing heavy damage to those around it. Must be called out to kill
+
+Volatile Beetles enter at 1:15 and then every 60 seconds thereafter 
+	  
+
+	  
+
+	Thos spits this at the tank, the tank should stand in it to avoid filling the arena, everyone else needs to avoid this. 
+	  
+
+	  
+
+	When spawned, starts an induction that MUST be CJd or creates a large puddle on the person with a green eye. T2+
+	  
+
+  
+
+	  
+
+	Daughters will do an enraged attack on the tank every 10s, this may be prevented by having the “Thossulun’s Pheromones” effect. She may apply this to you if you are within 10m of Thos. There is a similar effect that the daughters apply that prevent Thos from using enraged attack.
+	
+
+Boss 3 - Rûkhor, the Pale Herald
+By Yaur/Naur (Angmar)
+Overview
+
+
+Phase 1: DPS down Zabo. Interrupt the shield mechanic to avoid 30 seconds of reflect. Bloodless slaves need to be mezed or Zabo will get a significant damage increase if killed. Avoid whirling rend
+
+
+Phase 2: Tank swap Rukhor to manage blood drain, kill the wriggling cocoons and the adds within them. After all wriggling cocoons are destroyed, kill a still cocoon and drop necrotic ooze. Step into Necrotic ooze puddle to avoid Rukhor from healing. The entire group needs to do this in sync as one person who is drained can heal the boss significantly. After 36% Rukhor will phase and destroy the remaining cocoons. DPS race to kill before he heals. Its recommended to wait until blood surge is used before phasing.
+
+
+
+
+Role Specific
+
+
+Tank Strategy : Dual tank. Face tank both Rukhor and Zabo. Switch Rukhor tank when blood drain gets too much
+Yellow Support : Mez bloodless slaves. CJ Zabo when he puts up his shield. Debuff adds, prio enrage
+DPS Support : Oathies at start, Oathies Ruk after wriggling cocoons die, if available Othies Ruk at 36%
+Heals : Stagger fates, keep tank alive. Pop group bubbles and damage reduction during blood surge
+DPS : DPS down Zabo and avoid AoE on bloodless slaves. DPS wriggling cocoon adds. DPS race Ruk
+
+
+
+
+Fight Mechanics
+  
+
+	  
+
+	4 second induction aoe. If a player is hit then the boss regenerates if the wound is not cleansed
+	  
+
+	  
+  
+
+	Threat drop, need to taunt
+	  
+
+	  
+
+	Shouts first:“Show me your strength! Haha! 😂😂” Lasts 30 seconds
+
+
+All DPS must stop when he puts up shields, or DPSers may end up killing themselves. Bleeds/DOTs on the boss will reflect on DPSers. The boss putting up shields may be avoided by a yellow who does conjunctions
+	  
+
+	  
+
+	If killed, Bloodless Slaves  will buff Zabo. Need to mez. Soft DPS race because of this
+	  
+
+	  
+
+	if the boss finishes inducting and a player does not have the green necrotic ooze debuff, he will heal. The necrotic ooze debuff must be refreshed by stepping out and then back in the puddle because it will not refresh on a player already standing in a cocoon puddle 
+	  
+
+	  
+
+	Freed Rhino must be DPSd down quickly as stomp can oneshot squishies. 50m range
+	  
+
+	  
+
+	At 33% morale Ruk phases. Ruk pops all of the remaining cocoons. No more necrotic ooze puddles drop so it is a DPS race before he does his drain life skill
+	  
+  
+
+	  
+
+	AoE power drain. Can be interrupted by the tank.
+	  
+
+	  
+
+	AOE Skill applies strong bleed to entire group. Healers need to lock in
+	  
+
+	  
+
+	Ruk stacks blood infused over the fight. At tier 10 he will dispel this effect and use “blood surge”
+	  
+
+	  
+
+	Tiers up an effect that increases your incoming and outgoing damage. If you dont cure this effect at or before tier 10 you will wipe everyone in 20m when the effect expires and it will be really funny
+	  
+
+	  
+
+	Ruk stacks this effect on the tank, the tank needs to swap when it gets too hot.
+	
+
+
+
+Boss 4 - Shelob
+By Yaur/Naur (Angmar)
+Overview
+
+
+Phase 1 : handle binding webs, viscous webs, and distributed attacks. 2-4 players need to pick up torches. 1 player needs to pick up light bottle. DPS to 95%
+
+
+Phase 2: Shelob jumps on the ceiling and spits acid puddles, so group up. Corrall adds. Torch bearers burn dead adds. Minimize new adds spawning to reduce pressure on torch bearers. Kill order: weavers, spawners, ungol-stingers, stalkers, then hatchlings 
+
+
+  
+
+Stand here
+
+
+Phase 3 : Use the light bottle immediately. She will flip and you will need to clear her corruptions. Do this 3-4 times. Afterward you can flip her and do big dps burn. She will drop acid puddles during this time.
+
+
+
+
+Repeat phase 2 and 3 at 66% morale and 33% morale
+
+
+At 50% morale she will drop more % morale puddles
+
+
+
+
+Role Specific
+
+
+Tank Strategy : Dual tank shelob. Be aware of frontal distributed and acidic fangs dot. Switch off when dot is too heavy
+Yellow Support : Pick up torches. Enrage spawners. Prio enrage on boss during dps. Corruption rip when ready.
+DPS Support : Oathies burn when shelob is flipped and corruptions are gone. Corruption rip when ready
+Heals : Be aware of heavy dots on players and prepare for distributed. Full heal ambushed players
+DPS : Focus freeing trapped players. Corruption rip. Use dps cooldowns during boss phases. Dps spawners first, follow TA
+
+
+
+
+Fight Mechanics
+
+
+
+
+  
+
+	  
+
+	Heaving bellay is a heavy distributed. Instakill when underneath shelob
+	  
+
+  
+
+	  
+
+	Shelob will attack a random ally and encase them in webs. The raid must dps down the webs and free them or else shelob will eat them and regenerate. Does not affect shelobs main target
+	  
+
+	  
+
+	Threat drop
+	  
+
+  
+
+	  
+
+	Shelob will randomly attack 6 players and place hail of webs on them. Each player needs to walk out of the group and POT the effect. Group cleanses may drop other’s webs prematurely
+	  
+
+  
+  
+
+	  
+
+	Various frontal cleaves. Off tank should stand with main tank to help with distributed
+	  
+
+
+
+  
+
+	  
+
+	This item will appear on the floor and a player must find and put it into their inventory. Upon use, this will cause shelob to flip over. Age old hide is removed for the duration of the burn. 1m30s cooldown
+	  
+
+	  
+
+	the raid must remove 120 corruptions on shelob before DPS. Only vulnerable during topples t2+
+	  
+
+	  
+
+	When shelob goes on the ceiling. Ungol spawners will start creating brood hatchlings. These need to be burned by designated players after dying or else shelob will eat them and regenerate. The spawners themselves along with stingers also need to be burned.
+	  
+
+	  
+
+	Shelob will eat any spiders that are not burned during add phase and gain this buff
+	  
+
+	  
+
+	Permanent aura in 10m. Tiers up to t5 then applies an immunity to it for 20 seconds.T2+
+	  
+
+	  
+
+	There will be 4 torches around the arena. Designated people (yellows) need to pick them up and burn the add’s corpses during the add phase. Burn spawners first when available
+	  
+
+	  
+
+	These can trap/disable players. 1st kill priority
+	  
+
+	  
+
+	To cure, player needs a 100% morale restore
+	  
+
+	  
+
+	Spawns massive puddle on tank. Does 35% morale damage. This starts when shelob is at 50% health
+	  
+
+	  
+
+	Tank swap when dot is too heavy
+	  
+
+	  
+
+	Trailing puddle shelob leaves
+	By Yaur/Naur (Angmar)
+Valsh is a slacker

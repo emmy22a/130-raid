@@ -1,0 +1,6 @@
+{
+  "name": "Remmorchant Raid Notes",
+  "description": "Tactical raid guide and encounter reference for Remmorchant, the Net of Darkness — compiled by Yaur/Naur (Angmar).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
